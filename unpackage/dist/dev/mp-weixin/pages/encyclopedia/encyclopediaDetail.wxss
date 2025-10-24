@@ -1,0 +1,268 @@
+
+	/* 全局样式 */
+.department-container.data-v-4fcf6ea1 {
+		display: flex;
+		flex-direction: column;
+		min-height: 100vh;
+		background-color: #f5f7fa;
+}
+template.data-v-4fcf6ea1 {
+		height: 100%;
+		width: 100%;
+		background-color: #f8f8f8;
+		overflow: hidden;
+}
+.titlebox.data-v-4fcf6ea1 {
+		top: 0;
+		position: relative;
+		align-items: center;
+		justify-content: center;
+		margin-bottom: 20px;
+		letter-spacing: 1px;
+		margin: 0 auto;
+}
+.my_work_box.data-v-4fcf6ea1 {
+		margin: 13% 0 4% 0;
+		display: flex;
+		flex-direction: row;
+		align-items: left;
+		overflow: hidden;
+}
+.list_box.data-v-4fcf6ea1 {
+		height: calc(100vh - 130px);
+		width: 100%;
+		display: flex;
+		flex-direction: column;
+		justify-content: space-around;
+		box-sizing: border-box;
+		align-items: center;
+}
+
+
+	/* 导航栏样式 */
+.navbar.data-v-4fcf6ea1 {
+		display: flex;
+		justify-content: space-between;
+		align-items: center;
+		height: 44px;
+		padding: 0 16px;
+		background-color: #ffffff;
+		border-bottom: 1px solid #eee;
+}
+.navbar-title.data-v-4fcf6ea1 {
+		font-size: 18px;
+		font-weight: bold;
+		color: #333;
+}
+
+	/* 部门头部信息 */
+.department-header.data-v-4fcf6ea1 {
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		padding: 24px 16px;
+		background-color: #ffffff;
+		margin-bottom: 10px;
+}
+.logo-container.data-v-4fcf6ea1 {
+		width: 80px;
+		height: 80px;
+		margin-bottom: 16px;
+		border-radius: 8px;
+		overflow: hidden;
+		background-color: #f0f0f0;
+}
+.department-logo.data-v-4fcf6ea1 {
+		width: 100%;
+		height: 100%;
+}
+.department-title.data-v-4fcf6ea1 {
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+}
+.main-title.data-v-4fcf6ea1 {
+		font-size: 22px;
+		font-weight: bold;
+		color: #333;
+		margin-bottom: 4px;
+}
+.sub-title.data-v-4fcf6ea1 {
+		font-size: 14px;
+		color: #666;
+}
+
+	/* 通用区块样式 */
+.section.data-v-4fcf6ea1 {
+		background-color: #ffffff;
+		margin-bottom: 10px;
+		padding: 16px;
+}
+.section-title.data-v-4fcf6ea1 {
+		font-size: 16px;
+		font-weight: bold;
+		color: #333;
+		padding-bottom: 12px;
+		margin-bottom: 12px;
+		border-bottom: 1px solid #eee;
+}
+.intro-section .section-content.data-v-4fcf6ea1 {
+		padding: 0 4px;
+}
+.intro-text.data-v-4fcf6ea1 {
+		font-size: 14px;
+		color: #666;
+		line-height: 1.6;
+		text-align: justify;
+}
+.business-list.data-v-4fcf6ea1 {
+		display: grid;
+		grid-template-columns: 1fr 1fr;
+		gap: 14px;
+}
+.business-card.data-v-4fcf6ea1 {
+		background-color: #f9f9f9;
+		border-radius: 6px;
+		padding: 14px;
+		transition: transform 0.2s ease;
+}
+.business-card.data-v-4fcf6ea1:active {
+		transform: scale(0.98);
+}
+.business-header.data-v-4fcf6ea1 {
+		display: flex;
+		align-items: center;
+		margin-bottom: 6px;
+}
+.business-badge.data-v-4fcf6ea1 {
+		width: 6px;
+		height: 6px;
+		border-radius: 50%;
+		background-color: #1A56DB;
+		margin-right: 8px;
+}
+.business-name.data-v-4fcf6ea1 {
+		font-size: 15px;
+		font-weight: 500;
+		color: #333;
+}
+.business-desc.data-v-4fcf6ea1 {
+		font-size: 12px;
+		color: #666;
+		line-height: 1.5;
+}
+
+	/* 公众平台 */
+.platform-content.data-v-4fcf6ea1 {
+		display: flex;
+		flex-direction: column;
+		gap: 16px;
+}
+.wechat-platform.data-v-4fcf6ea1 {
+		display: flex;
+		align-items: center;
+		padding: 8px 0;
+}
+.wechat-qrcode.data-v-4fcf6ea1 {
+		width: 100px;
+		height: 100px;
+		margin-right: 16px;
+		border: 1px solid #eee;
+		padding: 4px;
+}
+.wechat-info.data-v-4fcf6ea1 {
+		flex: 1;
+}
+.wechat-name.data-v-4fcf6ea1 {
+		font-size: 16px;
+		font-weight: 500;
+		color: #333;
+		display: block;
+		margin-bottom: 8px;
+}
+.wechat-desc.data-v-4fcf6ea1 {
+		font-size: 13px;
+		color: #666;
+}
+.other-platforms.data-v-4fcf6ea1 {
+		display: flex;
+		flex-direction: column;
+		gap: 12px;
+}
+.platform-item.data-v-4fcf6ea1 {
+		display: flex;
+		align-items: center;
+		padding: 8px 0;
+		border-bottom: 1px solid #f0f0f0;
+}
+.platform-item.data-v-4fcf6ea1:last-child {
+		border-bottom: none;
+}
+.platform-item icon.data-v-4fcf6ea1 {
+		margin-right: 12px;
+}
+.platform-name.data-v-4fcf6ea1 {
+		font-size: 14px;
+		font-weight: 500;
+		color: #333;
+		margin-right: 8px;
+}
+.platform-account.data-v-4fcf6ea1 {
+		font-size: 13px;
+		color: #666;
+		flex: 1;
+		text-align: right;
+}
+
+	/* 办公地点 */
+.location-content.data-v-4fcf6ea1 {
+		display: flex;
+		flex-direction: column;
+		gap: 16px;
+}
+.location-item.data-v-4fcf6ea1 {
+		display: flex;
+		align-items: flex-start;
+}
+.location-item icon.data-v-4fcf6ea1 {
+		margin-right: 12px;
+		margin-top: 2px;
+		color: #FF7D00;
+}
+.location-text.data-v-4fcf6ea1 {
+		font-size: 14px;
+		color: #666;
+		line-height: 1.6;
+		flex: 1;
+}
+
+	/* 底部版权信息 */
+.footer.data-v-4fcf6ea1 {
+		padding: 16px;
+		background-color: #f5f7fa;
+		margin-top: auto;
+}
+.copyright.data-v-4fcf6ea1 {
+		font-size: 12px;
+		color: #999;
+		text-align: center;
+		display: block;
+}
+
+	/* 适配不同屏幕尺寸 */
+@media (max-width: 320px) {
+.business-name.data-v-4fcf6ea1 {
+			font-size: 13px;
+}
+.business-desc.data-v-4fcf6ea1 {
+			font-size: 11px;
+}
+}
+@media (min-width: 414px) {
+.section.data-v-4fcf6ea1 {
+			padding: 20px;
+}
+.business-grid.data-v-4fcf6ea1 {
+			gap: 20px;
+}
+}

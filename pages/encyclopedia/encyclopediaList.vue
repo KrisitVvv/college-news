@@ -11,7 +11,7 @@
 		<scroll-view class="list_box" scroll-y="true" show-scrollbar="false">
 			<div v-show="onImageDisplay" class="list_item" v-for="item in showList" @click="showDetail(item)">
 				<image style="width: 60px;height: 60px;border-radius: 8px;margin: 13px 13px 10px 10px;"
-					:src="'https://lemonscloud.cn'+item.src" @load="onImageLoad()" @error="onImageError()"></image>
+					:src="'https://127.0.0.1'+item.src" @load="onImageLoad()" @error="onImageError()"></image>
 				<div class="item_meg">
 					<text style="font-weight: bold;margin-top: 3px;">{{item.name}}</text>
 					<text v-if="showType=='department'"
@@ -55,7 +55,7 @@
 			getencyclopedia() {
 				this.onImageDisplay = false
 				uni.request({
-					url: 'https://127.0.0.1' + this.showType + '.php',
+					url: 'https://127.0.0.1/data/getencyclopedia_' + this.showType + '.php',
 					method: 'POST',
 					header: {
 						'content-type': 'application/json',

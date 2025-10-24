@@ -249,7 +249,7 @@
 						}
 						else if (res.keys.includes('Storageuser') && !res.keys.includes('work')) {
 							var name= uni.getStorageSync('Storageuser').id
-							var localurl="https://127.0.0.1"+name+".json"
+							var localurl="https://127.0.0.1/data/"+name+".json"
 							uni.request({
 								url: localurl,
 								success: res => {
@@ -439,7 +439,7 @@
 									"remind":"不提醒"
 								}
 								uni.request({
-									url:'https://127.0.0.1',
+									url:'https://127.0.0.1/data/postevent.php',
 									method: 'POST',
 									header: {
 										'content-type': 'application/json',

@@ -11,7 +11,7 @@
 		<scroll-view class="list_box" scroll-y="true" show-scrollbar="false">
 			<view class="department-header">
 				<view class="logo-container">
-					<image class="department-logo" :src="'https://lemonscloud.cn'+encyclopediaData.src" mode="widthFix"
+					<image class="department-logo" :src="'https://127.0.0.1'+encyclopediaData.src" mode="widthFix"
 						alt="部门logo">
 					</image>
 				</view>
@@ -51,7 +51,7 @@
 					</view>
 					<view class="platform-content">
 						<view class="wechat-platform">
-							<image class="wechat-qrcode" :src="'https://lemonscloud.cn'+item.mainicon" mode="widthFix"></image>
+							<image class="wechat-qrcode" :src="'https://127.0.0.1'+item.mainicon" mode="widthFix"></image>
 							<view class="wechat-info">
 								<text class="wechat-name">{{ item.wechatName }}</text>
 								<text class="wechat-desc">扫码关注获取更多资讯</text>
@@ -124,7 +124,7 @@
 
 		methods: {
 			getintroData(){
-				var localurl="https://lemonscloud.cn"+this.encyclopediaData.moreinfo
+				var localurl="https://127.0.0.1"+this.encyclopediaData.moreinfo
 				uni.request({
 					url: localurl,
 					success: res => {

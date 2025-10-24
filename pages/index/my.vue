@@ -244,7 +244,7 @@
 				})
 				uni.removeStorageSync('work')
 				uni.request({
-					url: 'https://127.0.0.1',
+					url: 'https://127.0.0.1/data/up_json.php',
 					method: 'POST',
 					header: {
 						'content-type': 'application/json',
@@ -289,7 +289,7 @@
 					"onlyAuthorize": true,
 					success: (res) => {
 						uni.request({
-							url: 'https://127.0.0.1/',
+							url: 'https://127.0.0.1/data/getinfo.php',
 							method: 'POST',
 							header: {
 								'content-type': 'application/json',
@@ -307,7 +307,7 @@
 			},
 			userlogin() {
 				uni.request({
-					url: 'https://127.0.0.1/',
+					url: 'https://127.0.0.1/data/login.php',
 					method: 'POST',
 					header: {
 						'content-type': 'application/json',
@@ -379,7 +379,7 @@
 						"grade": this.grade
 					}
 					uni.request({
-						url: 'https://127.0.0.1/',
+						url: 'https://127.0.0.1/data/register.php',
 						method: 'POST',
 						header: {
 							'content-type': 'application/json',
@@ -436,7 +436,7 @@
 					"grade": this.tempgrade
 				}
 				uni.request({
-					url: 'https://127.0.0.1/',
+					url: 'https://127.0.0.1/data/modifyuserinfo.php',
 					method: 'POST',
 					header: {
 						'content-type': 'application/json',

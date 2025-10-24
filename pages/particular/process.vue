@@ -43,7 +43,7 @@
 		methods: {
 			onloadLayout() {
 				uni.request({
-					url: 'https://127.0.0.1/',
+					url: 'https://127.0.0.1/data/getevent.php',
 					method: 'POST',
 					header: {
 						'content-type': 'application/json',
@@ -56,7 +56,7 @@
 			},
 			remove_old(){
 				uni.request({
-					url: 'https://127.0.0.1',
+					url: 'https://127.0.0.1/data/remove_old.php',
 					method: 'GET',
 					header: {
 						'content-type': 'application/json',
@@ -72,7 +72,7 @@
 					"decision":decisions
 					}
 				uni.request({
-					url: 'https://127.0.0.1',
+					url: 'https://127.0.0.1/data/process.php',
 					method: 'POST',
 					header: {
 						'content-type': 'application/json',

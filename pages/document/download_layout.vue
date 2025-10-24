@@ -70,7 +70,7 @@
 		methods: {
 			getdownloadList() {
 				uni.request({
-					url: 'https://127.0.0.1',
+					url: 'https://127.0.0.1/data/getdownloadList.php',
 					method: 'POST',
 					header: {
 						'content-type': 'application/x-www-form-urlencoded'
@@ -92,7 +92,7 @@
 			},
 			getformdownloadList() {
 				uni.request({
-					url: 'https://127.0.0.1',
+					url: 'https://127.0.0.1/data/getformdownloadList.php',
 					method: 'POST',
 					header: {
 						'content-type': 'application/x-www-form-urlencoded'
@@ -112,7 +112,7 @@
 			},
 			getnoticedownloadList() {
 				uni.request({
-					url: 'https://127.0.0.1',
+					url: 'https://127.0.0.1/data/getnoticedownloadList.php',
 					method: 'POST',
 					header: {
 						'content-type': 'application/x-www-form-urlencoded'
@@ -143,7 +143,7 @@
 				uni.showLoading({
 					title: '下载中...'
 				});
-				const fileUrl = `https://127.0.0.1${item.download}`;
+				const fileUrl = `https://127.0.0.1/data/document/${item.download}`;
 				console.log(fileUrl)
 				const downloadTask = uni.downloadFile({
 					url: fileUrl,

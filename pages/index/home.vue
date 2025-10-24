@@ -107,7 +107,7 @@
 		methods: {
 			getevent() {
 				uni.request({
-					url: 'https://127.0.0.1',
+					url: 'https://127.0.0.1/data/getshowevent.php',
 					method: 'POST',
 					header: {
 						'content-type': 'application/json',

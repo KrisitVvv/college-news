@@ -1,0 +1,15 @@
+{
+  "hash": "c955422f",
+  "configHash": "33c7ab50",
+  "lockfileHash": "e3b0c442",
+  "browserHash": "05ab144c",
+  "optimized": {
+    "@dcloudio/uni-ui/lib/uni-popup/popup.js": {
+      "src": "../../../../../node_modules/@dcloudio/uni-ui/lib/uni-popup/popup.js",
+      "file": "@dcloudio_uni-ui_lib_uni-popup_popup__js.js",
+      "fileHash": "7a26ca44",
+      "needsInterop": false
+    }
+  },
+  "chunks": {}
+}

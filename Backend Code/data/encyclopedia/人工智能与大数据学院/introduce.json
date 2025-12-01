@@ -1,0 +1,59 @@
+{
+  "encyclopediaOtherData": [
+    {
+      "type": "CardIntroduce",
+      "title": "下设业务",
+      "CardIntroduceItems": [
+        {
+          "name": "教学管理科",
+          "desc": "负责教学计划制定与实施"
+        },
+        {
+          "name": "学籍管理科",
+          "desc": "负责学生学籍及档案管理"
+        },
+        {
+          "name": "考试中心",
+          "desc": "负责各类考试组织安排"
+        },
+        {
+          "name": "实践教学科",
+          "desc": "负责实践教学与实习管理"
+        },
+        {
+          "name": "质量监控科",
+          "desc": "负责教学质量评估与监控"
+        },
+        {
+          "name": "教材管理科",
+          "desc": "负责教材征订与发放"
+        }
+      ]
+    },
+    {
+      "type": "PublicPlatform",
+      "title": "下设业务",
+      "mainicon": "/static/add.png",
+      "wechatName": "XX大学教务处",
+      "otherPlatforms": [
+        {
+          "name": "官方微博",
+          "account": "@XX大学教务处",
+          "icon": "share"
+        },
+        {
+          "name": "抖音账号",
+          "account": "XX大学教务处",
+          "icon": "video"
+        }
+      ]
+    },
+    {
+      "type": "ChatInformation",
+      "title": "办公地点",
+      "officeLocation": "XX校区行政楼302室",
+      "officePhone": "010-12345678",
+      "officeHours": "工作日 8:30-11:30, 14:00-17:30"
+    }
+  ]
+}

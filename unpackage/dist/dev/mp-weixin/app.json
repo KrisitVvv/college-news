@@ -1,0 +1,56 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/index/home",
+    "pages/index/my",
+    "pages/about/about",
+    "pages/particular/question",
+    "pages/particular/process",
+    "pages/particular/eventList",
+    "pages/document/study",
+    "pages/document/download_layout",
+    "pages/encyclopedia/encyclopediaList",
+    "pages/about/questions",
+    "pages/encyclopedia/encyclopediaDetail",
+    "pages/document/uploadfile"
+  ],
+  "window": {
+    "navigationStyle": "custom",
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "小城知道",
+    "navigationBarBackgroundColor": "#e4e4e4",
+    "backgroundColor": "#e4e4e4",
+    "backgroundTextStyle": "dark"
+  },
+  "tabBar": {
+    "backgroundColor": "#f8f8f8",
+    "color": "#7A7E83",
+    "selectedColor": "#007AFF",
+    "borderStyle": "white",
+    "list": [
+      {
+        "selectedIconPath": "/static/list_active.png",
+        "iconPath": "/static/list.png",
+        "pagePath": "pages/index/index",
+        "text": "我的待办"
+      },
+      {
+        "selectedIconPath": "/static/grid_active.png",
+        "iconPath": "/static/grid.png",
+        "pagePath": "pages/index/home",
+        "text": "广场"
+      },
+      {
+        "selectedIconPath": "/static/me_active.png",
+        "iconPath": "/static/me.png",
+        "pagePath": "pages/index/my",
+        "text": "我的"
+      }
+    ]
+  },
+  "requestWhiteList": [
+    "/static/"
+  ],
+  "permission": {},
+  "usingComponents": {}
+}
